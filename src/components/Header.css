@@ -1,0 +1,305 @@
+/* Premium SaaS Header with Tim Hortons Warmth */
+.header-modern {
+    background: var(--white);
+    border-bottom: 1px solid var(--border-light);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.85);
+}
+
+.header-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-md) 0;
+    height: 80px;
+}
+
+/* Logo */
+.logo-modern {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.logo-img {
+    height: 48px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Desktop Navigation */
+.nav-modern {
+    display: none;
+    align-items: center;
+    gap: var(--space-xl);
+    flex: 1;
+    justify-content: center;
+}
+
+.nav-item {
+    color: var(--charcoal-light);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: var(--font-size-sm);
+    padding: var(--space-sm) 0;
+    position: relative;
+    transition: all var(--transition-fast);
+    letter-spacing: 0.01em;
+}
+
+.nav-item::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary-red);
+    transition: width var(--transition-base);
+}
+
+.nav-item:hover {
+    color: var(--primary-red);
+}
+
+.nav-item:hover::after {
+    width: 100%;
+}
+
+/* Header Actions */
+.header-actions {
+    display: none;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+/* Search Box - SaaS Style */
+.search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: var(--gray-50);
+    border-radius: var(--radius-md);
+    padding: var(--space-xs) var(--space-sm);
+    border: 1px solid var(--border-medium);
+    transition: all var(--transition-base);
+}
+
+.search-box:focus-within {
+    background: var(--white);
+    border-color: var(--primary-red);
+    box-shadow: 0 0 0 4px var(--primary-red-soft);
+}
+
+.search-input {
+    background: transparent;
+    border: none;
+    color: var(--charcoal);
+    font-size: var(--font-size-sm);
+    outline: none;
+    width: 140px;
+    padding: var(--space-xs);
+}
+
+.search-input::placeholder {
+    color: var(--charcoal-muted);
+}
+
+.search-btn {
+    background: transparent;
+    border: none;
+    color: var(--charcoal-muted);
+    cursor: pointer;
+    padding: var(--space-xs);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color var(--transition-fast);
+}
+
+.search-btn:hover {
+    color: var(--primary-red);
+}
+
+/* Contact Button */
+.contact-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: var(--space-sm) var(--space-md);
+    background: var(--white);
+    border-radius: var(--radius-md);
+    color: var(--charcoal-light);
+    text-decoration: none;
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    transition: all var(--transition-base);
+    border: 1px solid var(--border-medium);
+}
+
+.contact-btn:hover {
+    border-color: var(--charcoal-light);
+    background: var(--gray-50);
+}
+
+/* CTA Button - Bold Red */
+.cta-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: 0 var(--space-lg);
+    height: 44px;
+    background: var(--primary-red);
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: var(--font-size-sm);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-base);
+    box-shadow: 0 4px 12px rgba(200, 16, 46, 0.12);
+}
+
+.cta-btn:hover {
+    background: var(--primary-red-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(200, 16, 46, 0.2);
+}
+
+.cta-btn svg {
+    stroke-width: 2.5;
+}
+
+/* Mobile Toggle */
+.mobile-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--gray-50);
+    border: 1px solid var(--border-medium);
+    border-radius: var(--radius-md);
+    padding: var(--space-xs);
+    color: var(--charcoal);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.mobile-toggle:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* Mobile Navigation */
+.nav-mobile-modern {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    padding: var(--space-lg) 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin-top: var(--space-md);
+}
+
+.nav-item-mobile {
+    color: var(--white);
+    text-decoration: none;
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+    font-weight: 500;
+}
+
+.nav-item-mobile:hover {
+    background: var(--primary-red-soft);
+    color: var(--primary-red);
+}
+
+/* Desktop View */
+@media (min-width: 992px) {
+    .nav-modern {
+        display: flex;
+    }
+
+    .header-actions {
+        display: flex;
+    }
+
+    .mobile-toggle {
+        display: none;
+    }
+
+    .nav-mobile-modern {
+        display: none;
+    }
+}
+
+/* Tablet View */
+@media (max-width: 991px) and (min-width: 768px) {
+    .logo-img {
+        height: 40px;
+    }
+
+    .header-actions {
+        display: flex;
+    }
+
+    .search-box {
+        width: 40px;
+        overflow: hidden;
+    }
+
+    .search-box.active {
+        width: 200px;
+    }
+
+    .search-input {
+        width: 0;
+    }
+
+    .search-box.active .search-input {
+        width: 140px;
+    }
+
+    .contact-btn span {
+        display: none;
+    }
+}
+
+/* Mobile View */
+@media (max-width: 767px) {
+    .logo-img {
+        height: 35px;
+    }
+
+    .header-actions {
+        display: none;
+    }
+}
+
+/* WhatsApp Chat Button */
+.whatsapp-chat-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: var(--space-sm) var(--space-md);
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    border-radius: var(--radius-full);
+    color: var(--white);
+    text-decoration: none;
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    transition: all var(--transition-base);
+    box-shadow: 0 2px 10px rgba(37, 211, 102, 0.3);
+    white-space: nowrap;
+}
+
+.whatsapp-chat-btn:hover {
+    background: linear-gradient(135deg, #128C7E, #075E54);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+}
+
+.whatsapp-chat-btn svg {
+    stroke-width: 0;
+}

@@ -1,0 +1,15 @@
+# Backend dependencies
+node_modules/
+
+# Uploaded prescription files
+uploads/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
